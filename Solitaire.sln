@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Api", "Solitaire.Api\Solitaire.Api.csproj", "{AE35EC29-41C6-451A-8B2C-4A993A54BF75}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Application", "Solitaire.Application\Solitaire.Application.csproj", "{6C5BF2FD-1825-4DC7-9BBF-18AF83F4FE2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Domain", "Solitaire.Domain\Solitaire.Domain.csproj", "{5A5814C2-0389-46FF-A4AA-A555C012D35A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Infrastructure", "Solitaire.Infrastructure\Solitaire.Infrastructure.csproj", "{5A7DE0FD-E839-41B4-BBFF-72457E89BCE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Persistence", "Solitaire.Persistence\Solitaire.Persistence.csproj", "{007832F5-7E21-48BC-AFBE-DE40014E2151}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE35EC29-41C6-451A-8B2C-4A993A54BF75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE35EC29-41C6-451A-8B2C-4A993A54BF75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE35EC29-41C6-451A-8B2C-4A993A54BF75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE35EC29-41C6-451A-8B2C-4A993A54BF75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C5BF2FD-1825-4DC7-9BBF-18AF83F4FE2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C5BF2FD-1825-4DC7-9BBF-18AF83F4FE2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C5BF2FD-1825-4DC7-9BBF-18AF83F4FE2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C5BF2FD-1825-4DC7-9BBF-18AF83F4FE2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A5814C2-0389-46FF-A4AA-A555C012D35A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A5814C2-0389-46FF-A4AA-A555C012D35A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A5814C2-0389-46FF-A4AA-A555C012D35A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A5814C2-0389-46FF-A4AA-A555C012D35A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A7DE0FD-E839-41B4-BBFF-72457E89BCE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A7DE0FD-E839-41B4-BBFF-72457E89BCE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A7DE0FD-E839-41B4-BBFF-72457E89BCE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A7DE0FD-E839-41B4-BBFF-72457E89BCE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{007832F5-7E21-48BC-AFBE-DE40014E2151}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{007832F5-7E21-48BC-AFBE-DE40014E2151}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{007832F5-7E21-48BC-AFBE-DE40014E2151}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{007832F5-7E21-48BC-AFBE-DE40014E2151}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AE35EC29-41C6-451A-8B2C-4A993A54BF75} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{6C5BF2FD-1825-4DC7-9BBF-18AF83F4FE2F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{5A5814C2-0389-46FF-A4AA-A555C012D35A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{5A7DE0FD-E839-41B4-BBFF-72457E89BCE1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{007832F5-7E21-48BC-AFBE-DE40014E2151} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B53477F-9876-4EC3-A864-5C133F5AF5B4}
+	EndGlobalSection
+EndGlobal
