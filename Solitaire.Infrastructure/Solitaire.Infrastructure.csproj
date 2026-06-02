@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Solitaire.Domain\Solitaire.Domain.csproj" />
+    <ProjectReference Include="..\Solitaire.Persistence\Solitaire.Persistence.csproj" />
+  </ItemGroup>
+
 </Project>
